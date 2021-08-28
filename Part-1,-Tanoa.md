@@ -1,5 +1,3 @@
-# Part 1, Tanoa
-
 ## Global notes:
 
 Era is the mid-60s, beginning of Vietnam war.
