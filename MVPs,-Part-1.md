@@ -1,4 +1,4 @@
-# MVP1 - 🟠
+# MVP - 🟠
 
 * To have factions built out.
 * To have indfor presence in town.
