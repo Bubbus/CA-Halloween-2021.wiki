@@ -6,7 +6,7 @@
 * To have indfor presence and extract vics at airfield.
 * To have framework configured to run an acceptable Zeus mission with the factions.
 
-# MVP2 - 🔴
+# Iteration 2 - 🔴
 
 * To have the planes take-off reliably.
 * To have more elaborate objective presence and activation.
@@ -14,7 +14,7 @@
 * To have minimal setpieces in predicted player lines of travel.
 * more?
 
-# MVP3 - 🔴
+# Iteration 3 - 🔴
 
 * To have fully-realised objectives and activation (if applicable)
 * To have as many setpieces as is desirable.
