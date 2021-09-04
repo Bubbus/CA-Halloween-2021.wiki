@@ -18,6 +18,7 @@
 * To have fully-realised airport and radio tower setpieces.
 * To have a more elaborate and intuitive unconsciousness / "moved to ritual camp" transition.
 * To have specialised respawn rules apply depending on the mission phase.
+* To have basic and minimal anomaly pre-placements in AO.
 * To have a simple task-system setup.
 * more?
 
@@ -35,4 +36,5 @@
 * To have a finalised "temple plane" sequence.
 * To have a more elaborate and automated ending transition upon the heart destruction.
 * To have a finalised task-system setup if applicable.
+* To have triggered / player-reactive anomaly placements in AO.
 * more?
