@@ -1,6 +1,7 @@
 # MVP - 🟠
 
 * To have factions built out.
+* To have full framework configuration settings applied.
 * To have indfor presence in town.
 * To have objectives in jungles with basic trigger-based activation.
 * To have indfor presence and extract vics at airfield.
