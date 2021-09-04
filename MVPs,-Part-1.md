@@ -13,6 +13,7 @@
 * To have more elaborate objective presence and activation.
 * To have premade opposition presences in AO.
 * To have minimal setpieces in predicted player lines of travel.
+* To have a basic task-system setup.
 * more?
 
 # Iteration 3 - 🔴
@@ -21,4 +22,5 @@
 * To have as many setpieces as is desirable.
 * To have ambient AI combat in AO.
 * To have AI fighting at airport to be quelled by players before extract.
+* To have a finalised task-system setup if applicable.
 * more?
