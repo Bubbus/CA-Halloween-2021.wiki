@@ -16,6 +16,8 @@
 
 # General notes:
 
+* Iteration workflow, see details here: [MVP - Iteration flow](https://github.com/Bubbus/CA-Halloween-2021/wiki/MVP---Iteration-flow)
+
 * MVPs to be marked with traffic-lights for readiness state: 🔴🟠🟢
     * 🔴 - Contents not finalised, further discussion or progress needed.
     * 🟠 - Contents potentially finalised, up for review.
