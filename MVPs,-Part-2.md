@@ -18,7 +18,7 @@
 * To have fully-realised airport and radio tower setpieces.
 * To have a more elaborate and intuitive unconsciousness / "moved to ritual camp" transition.
 * To have specialised respawn rules apply depending on the mission phase.
-* To have a pre-placed AI presence at the appropriate phase of the mission.
+* To have a simple task-system setup.
 * more?
 
 # Iteration 3 - 🔴
@@ -27,10 +27,12 @@
 * To have lootbox system applied to resupply camps.
 * To have a basic "temple plane" effect / transition.
 * To have a finalised "moved to ritual camps" transition.
+* To have a pre-placed AI presence at the appropriate phase of the mission.
 * more?
 
 # Iteration 4 - 🔴
 
 * To have a finalised "temple plane" sequence.
 * To have a more elaborate and automated ending transition upon the heart destruction.
+* To have a finalised task-system setup if applicable.
 * more?
