@@ -1,6 +1,6 @@
 ## Global notes:
 
-Takes place same day or day after.
+Takes place same day - early evening mixed with fog and rain.  Dark enough that flares can be seen but not too dark.
 Northwestern airstrip was fine at time of takeoff, during flight it has been raided by the cult - pyres, fires etc.
 land at 
 Jeeps staged at airstrip, AO heavily suggesting a drive to the north.
@@ -19,9 +19,6 @@ Jeeps staged at airstrip, AO heavily suggesting a drive to the north.
 1. The heart is destroyed and the party is shifted...
 
 ## Concerns:
-* What's the timing like - if Pt.1 happens in the morning this can be afternoon/evening perhaps?  Otherwise it was an overnight flight?
-
-**Early morning or early evening IMO, mixed with fog and rain. Dreary and eerie, dark enough that flares can be seen but not too dark.**
 * There is a motivational gap between #4 and #5 - how do they know to go to the temple?
 
 **1. Idea here is that they're a US-aligned PMC so they called for help on the radio at #4, only for it to get blasted to bits very visibly and loudly by the temple/heart. Helicopters and/or jets get shot down. Potentially have a radio call after that tells them they're on their own til that threat is dealt with. Could have a little fun here and name-drop Mike Force as the ones coming to rescue them -- it was active from '64 to '74, so they fit within our early war -> late war time skip.**
