@@ -32,5 +32,5 @@
 
 * To have scripted Simplex or recorded extract vehicles.
 * To have a fully-realised mission-intro sequence, "exiting the portal".
-* To have a finalised mission-end sequence, potentially the "inception end" as described in Part 3 page.
+* To have a finalised mission-end sequence, potentially the "inception end" as described in Cool Ideas page.
 * more?
