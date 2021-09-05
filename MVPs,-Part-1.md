@@ -1,4 +1,4 @@
-# MVP - 🟠
+# MVP - 🟢
 
 * To have factions built out.
 * To have full framework configuration settings applied.
