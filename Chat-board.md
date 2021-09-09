@@ -11,12 +11,15 @@
 * Ambient hellblast of heart or something
 
 
+* Foreshadow cultists at ruins/sties, lightly
+
 # Part 1
 :)
 
 # Part 2
 
 ### * Discuss concerns
+
 ### * Discuss cult and heart
 ### * Discuss temple and potential "temple plane"
 
