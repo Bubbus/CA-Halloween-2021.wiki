@@ -1,9 +1,9 @@
 # Part 2
 ## The Cult
-??
+Melee, short-range weapons, limited ammo.
 
 ## Indigenous forces - ARVN
-what did they have early on?
+Spec ops doing sneaky things before the war begins proper - Mike Force caches.
 
 # Part 3
 
