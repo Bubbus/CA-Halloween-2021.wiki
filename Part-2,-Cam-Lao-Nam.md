@@ -33,4 +33,7 @@ Jeeps staged at airstrip, AO heavily suggesting a drive to the north.
 **Hub and spoke, where the hub is the central radio camp. May need to be a semi-circle to prevent players finding the temple too early. Radio camp should be prominent and visible from in/around the ritual camps.**
 * Respawn mode for players during this phase?
 
-**Custom version of the player spawner module that has them 'wake up' just like they did when first teleported, potentially with a guaranteed melee weapon this time. Stretch goal of this would be to have a few ritual camp compositions that we can place down as needed to respawn them -- then delete them once they're out of sight. Extra spooky if they find out it's gone, maybe leave certain parts like bloodstains.**
+**
+Stage 1: use that script that yeets you into the jungle.
+Stage 2: edit it to put you near a ritual camp or similar
+Stage 3: spawn on a preplaced "sacrifice bed" object that disappears when they leave.**
