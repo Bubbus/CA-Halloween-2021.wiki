@@ -11,7 +11,7 @@
 
 ### * Discuss concerns
 ### * Discuss cult and heart
-###* Discuss temple and potential "temple plane"
+### * Discuss temple and potential "temple plane"
 
 # Part 3
 
