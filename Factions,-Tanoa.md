@@ -1,7 +1,7 @@
 # Government forces
 
-Equipment suggests backing or trade links.  Are they independent, backed by US or the wider West?  Soviet-backed probably doesn't work if the Party is Western.
+Ex-French colony, independent remnant government (French nationals) in process of decolonisation, power struggle/vacuum, still warm relations to US.  Leftover French equipment with old US surplus.
 
 # The opposition
 
-Rebels, insurgents?  Political opposition?  Home-grown or Soviet-backed?
+Soviet-backed, pro-native government, Soviet surplus with mixture of captured Gov weapons.
