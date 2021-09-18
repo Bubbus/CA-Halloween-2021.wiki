@@ -11,7 +11,7 @@
 * To have simple radio-camp setpiece.
 * To have simple, destructible "heart" objective.
 
-# Iteration 2 - 🔴
+# Iteration 2 - 🟠
 
 * To have briefings written in map screen.
 * To have the mission start with planes airborne and players reliably placed within.
