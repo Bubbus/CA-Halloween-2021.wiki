@@ -11,6 +11,7 @@
 
 # Iteration 2 - 🔴
 
+* To have briefings written in map screen.
 * To have a more elaborate "exit portal" effect.
 * To have player motivation imparted by in-game sequence or effect.
 * To establish link between the player group's return and the odd happenings.
