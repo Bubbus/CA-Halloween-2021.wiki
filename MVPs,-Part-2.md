@@ -13,6 +13,7 @@
 
 # Iteration 2 - 🔴
 
+* To have briefings written in map screen.
 * To have the mission start with planes airborne and players reliably placed within.
 * To have plane landings occur reliably in the most convenient manner discovered.
 * To have fully-realised airport and radio tower setpieces.
