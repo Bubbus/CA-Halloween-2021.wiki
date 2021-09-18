@@ -9,6 +9,7 @@
 
 # Iteration 2 - 🔴
 
+* To have briefings written in map screen.
 * To have the planes take-off reliably.
 * To have more elaborate objective presence and activation.
 * To have premade opposition presences in AO.
