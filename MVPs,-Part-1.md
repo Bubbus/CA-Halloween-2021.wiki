@@ -7,7 +7,7 @@
 * To have indfor presence and extract vics at airfield.
 * To have framework configured to run an acceptable Zeus mission with the factions.
 
-# Iteration 2 - 🔴
+# Iteration 2 - 🟠
 
 * To have briefings written in map screen.
 * To have the planes take-off reliably.
