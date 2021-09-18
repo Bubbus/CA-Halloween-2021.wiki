@@ -9,7 +9,7 @@
 * To have a basic task-system setup.
 * To have extraction provided by Zeus-piloted helo.
 
-# Iteration 2 - 🔴
+# Iteration 2 - 🟠
 
 * To have briefings written in map screen.
 * To have a more elaborate "exit portal" effect.
